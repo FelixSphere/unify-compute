@@ -183,6 +183,15 @@ account. Two consequences:
   answers the app host); against a public site host its app-host checks
   fail on every build, so compare only the blocks a release changes.
   Records: `deploy/releases/2026-11-23-*cross-product-links.md`.
+- **2026-12-31, both hosts on footer-malaysian-company (#174):** compute-api
+  `577de6b8…` (unchanged) and site `e4940f48…` (`3ee9e28`, the Malaysian
+  company and its address in every public footer, one privacy-page sentence).
+  Staging run 52978498986, production 52979149671. No migration. Both hosts'
+  PREVIOUS_RELEASE is `577de6b8…` / `b0347e7d…`, so `mode=rollback` is a
+  site-only step. Known, older than this release: the app host's 404 page
+  loads no script, so it is English in every language. Dispatch status runs
+  one at a time; a second one queued makes the first refuse. Records:
+  `deploy/releases/2026-12-31-*footer-malaysian-company.md`.
 - **Your AWS credentials in a cloud session:** as of 2026-11-09 there are
   none. `AWS_ACCESS_KEY_ID` is a proxy placeholder (`prox…`), and AWS answers
   `InvalidClientTokenId`; a substituted placeholder cannot work for SigV4.
