@@ -40,7 +40,7 @@ export function PrivacyPage({ locale }: { locale: Locale }) {
           </p>
         )}
         <div lang="en" dir="ltr">
-        <p className="legal-updated">Last updated: October 3, 2026</p>
+        <p className="legal-updated">Last updated: December 31, 2026</p>
 
         <p>
           This Privacy Policy describes Our policies and procedures on the
@@ -89,6 +89,10 @@ export function PrivacyPage({ locale }: { locale: Locale }) {
           &quot;Us&quot; or &quot;Our&quot; in this Agreement) refers to
           FelixSphere LLC. Unify Compute is a UnifyAI product operated by
           FelixSphere LLC, 6 Karen Ct, CA 94010, United States.
+        </p>
+
+        <p lang={locale} dir={locale === 'ar' ? 'rtl' : 'ltr'}>
+          {t('UNIFY AI SDN. BHD. is a company registered in Malaysia. Contracts and payments may be handled by FelixSphere LLC, a US company.')}
         </p>
 
         <p>For the purpose of the GDPR, the Company is the Data Controller.</p>

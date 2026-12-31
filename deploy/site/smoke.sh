@@ -110,7 +110,11 @@ for page in / /start /privacy /marketplace; do
     echo "FAIL $page: links to compute.unifyai.us/terms, which does not exist"; fail=1; links_ok=0
   fi
   # UI-STANDARD 2026-10-03: FelixSphere LLC is the legal entity, named on the
-  # legal page only; the Malaysian company line is gone everywhere.
+  # legal page only; the old Malaysian address is gone everywhere.
+  # UI-STANDARD 2026-12-31: every footer also names the Malaysian company.
+  for line in 'UNIFY AI SDN. BHD. (202601032128)' 'Lot 02-AD, Level 5, Menara Pandan B, Persiaran MPAJ, Jalan Pandan Utama, Pandan Indah, 55100 Kuala Lumpur'; do
+    grep -qF "$line" "$tmp/links" || { echo "FAIL $page: footer lacks \"$line\""; fail=1; links_ok=0; }
+  done
   if grep -qE 'Petaling Jaya|Lebuh Bandar Utama' "$tmp/links"; then
     echo "FAIL $page: still carries the old Malaysian address"; fail=1; links_ok=0
   fi

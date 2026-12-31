@@ -219,5 +219,7 @@
   "Run AI jobs on GPUs on demand": "شغّل مهام الذكاء الاصطناعي على وحدات GPU عند الطلب",
   "Expert training and evaluation data": "بيانات تدريب وتقييم يعدّها خبراء",
   "Lock GPU capacity ahead of time": "احجز سعة GPU مسبقًا",
-  "AI that improves from your team's corrections": "ذكاء اصطناعي يتحسّن من تصحيحات فريقك"
+  "AI that improves from your team's corrections": "ذكاء اصطناعي يتحسّن من تصحيحات فريقك",
+  "Malaysia": "ماليزيا",
+  "UNIFY AI SDN. BHD. is a company registered in Malaysia. Contracts and payments may be handled by FelixSphere LLC, a US company.": "شركة UNIFY AI SDN. BHD.\u200e مسجلة في ماليزيا. وقد تتولى شركة FelixSphere LLC، وهي شركة أمريكية، معالجة العقود والمدفوعات."
 }

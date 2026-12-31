@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { localizeHref, type Locale } from '@/lib/i18n/config';
 import { getT } from '@/lib/i18n/translate';
-import { BrandLockup, CompanyLine } from './brand';
+import { BrandLockup, CompanyAddress, CompanyLine } from './brand';
 import { AccountLink } from './account-link';
 import { languageLinks } from './i18n-links';
 import { LanguageList } from './language-switcher';
@@ -45,6 +45,7 @@ export function SiteFooter({
       <FooterProducts locale={locale} />
       <LanguageList links={languageLinks(path, locale)} label={t('Language')} className="footer-languages" />
       <CompanyLine legal={current === '/privacy'} />
+      <CompanyAddress t={t} />
     </footer>
   );
 }

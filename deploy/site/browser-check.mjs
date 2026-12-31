@@ -223,9 +223,12 @@ const termsLinks = (selector) =>
   evaluate(`[...document.querySelectorAll(${JSON.stringify(selector)})].filter((a) => /terms/i.test(a.textContent)).map((a) => a.textContent.trim() + '|' + a.getAttribute('href') + '|' + (a.target || ''))`);
 const deadTerms = `document.querySelectorAll('a[href*="compute.unifyai.us/terms"]').length`;
 // UI-STANDARD 2026-10-03: page footers carry the brand only; the legal page
-// adds the legal entity. The Malaysian company line is gone.
+// adds the legal entity. The Malaysian company (UI-STANDARD 2026-12-31) is a
+// separate <address> below this line on every page.
 const BRAND_LINE = `© ${new Date().getFullYear()} UnifyAI`;
 const ENTITY_LINE = 'Operated by FelixSphere LLC · 6 Karen Ct, CA 94010, United States';
+const MALAYSIAN_COMPANY =
+  'UNIFY AI SDN. BHD. (202601032128) · Malaysia\nLot 02-AD, Level 5, Menara Pandan B, Persiaran MPAJ, Jalan Pandan Utama, Pandan Indah, 55100 Kuala Lumpur';
 const COMPANY_LINE = `document.querySelector('footer .copyright')?.innerText.trim() ?? null`;
 
 // A marker on window survives a client-side navigation and is gone after a
@@ -1465,6 +1468,8 @@ try {
     const line = await evaluate(COMPANY_LINE);
     const want = `${BRAND_LINE}\n${ENTITY_LINE}`;
     check(line === want, '/privacy footer names FelixSphere LLC under the brand line', `/privacy footer company line: ${JSON.stringify(line)}`);
+    const company = await evaluate(`document.querySelector('footer .copyright + address.company')?.innerText.trim() ?? null`);
+    check(company === MALAYSIAN_COMPANY, '/privacy footer names the Malaysian company below it', `/privacy footer Malaysian company: ${JSON.stringify(company)}`);
   }
 
   // The eleven languages (UI-STANDARD "Languages"): the footer switcher keeps the

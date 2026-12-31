@@ -128,6 +128,7 @@ const c: Record<string, string> = {
   'common.load-more': 'Cargar más',
   'common.log-in': 'Iniciar sesión',
   'common.log-out': 'Cerrar sesión',
+  'common.malaysia': 'Malasia',
   'common.menu': 'Menú',
   'common.name': 'Nombre',
   'common.nav-foot': 'Trabajos en GPU, facturados por segundo',

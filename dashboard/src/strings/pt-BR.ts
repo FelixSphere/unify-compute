@@ -142,6 +142,7 @@ const c: Record<string, string> = {
   'common.loading-your-balance': 'Carregando seu saldo…',
   'common.log-in': 'Entrar',
   'common.log-out': 'Sair',
+  'common.malaysia': 'Malásia',
   'common.menu': 'Menu',
   'common.name': 'Nome',
   'common.nav-foot': 'Jobs em GPU, cobrados por segundo',

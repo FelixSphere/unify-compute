@@ -1,4 +1,6 @@
 import Image from 'next/image';
+import { COMPANY_ADDRESS, COMPANY_NAME } from '@/lib/company';
+import type { T } from '@/lib/i18n/translate';
 
 // The wordmark is fixed artwork: always this SVG, never text in a web font.
 // At 148px the mark inside it is 34px tall (UI-STANDARD header size); the
@@ -32,5 +34,19 @@ export function CompanyLine({ legal = false }: { legal?: boolean }) {
         </>
       )}
     </span>
+  );
+}
+
+// <bdi dir="ltr"> keeps the number and the address in order on the Arabic
+// pages, while the block itself still aligns to the right there.
+export function CompanyAddress({ t }: { t: T }) {
+  return (
+    <address className="company">
+      <bdi dir="ltr">
+        {COMPANY_NAME} · {t('Malaysia')}
+      </bdi>
+      <br />
+      <bdi dir="ltr">{COMPANY_ADDRESS}</bdi>
+    </address>
   );
 }

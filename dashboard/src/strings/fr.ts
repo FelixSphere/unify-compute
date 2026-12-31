@@ -142,6 +142,7 @@ const c: Record<string, string> = {
   'common.loading-your-balance': 'Chargement de votre solde…',
   'common.log-in': 'Se connecter',
   'common.log-out': 'Se déconnecter',
+  'common.malaysia': 'Malaisie',
   'common.menu': 'Menu',
   'common.name': 'Nom',
   'common.nav-foot': 'Tâches GPU, facturées à la seconde',

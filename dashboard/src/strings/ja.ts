@@ -142,6 +142,7 @@ const c: Record<string, string> = {
   'common.loading-your-balance': '残高を読み込んでいます…',
   'common.log-in': 'ログイン',
   'common.log-out': 'ログアウト',
+  'common.malaysia': 'マレーシア',
   'common.menu': 'メニュー',
   'common.name': '名前',
   'common.nav-foot': 'GPU ジョブ、秒単位で課金',
