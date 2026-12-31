@@ -128,6 +128,7 @@ const c: Record<string, string> = {
   'common.load-more': '載入更多',
   'common.log-in': '登入',
   'common.log-out': '登出',
+  'common.malaysia': '馬來西亞',
   'common.menu': '選單',
   'common.name': '名稱',
   'common.nav-foot': 'GPU 工作，按秒計費',

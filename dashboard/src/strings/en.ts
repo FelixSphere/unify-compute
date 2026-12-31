@@ -146,6 +146,7 @@ const en: Record<string, string> = {
   'common.loading-your-balance': 'Loading your balance…',
   'common.log-in': 'Log in',
   'common.log-out': 'Log out',
+  'common.malaysia': 'Malaysia',
   'common.menu': 'Menu',
   'common.name': 'Name',
   'common.nav-foot': 'GPU jobs, billed by the second',

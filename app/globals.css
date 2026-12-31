@@ -212,7 +212,8 @@ footer { display: flex; align-items: center; column-gap: 32px; flex-wrap: wrap; 
 footer > span { font-size: var(--u-text-sm); color: var(--u-text-muted); }
 footer .footer-links { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-inline-start: auto; font-size: var(--u-text-sm); }
 footer .footer-links a[aria-current] { color: var(--u-text-muted); }
-footer > .copyright { width: 100%; font-size: var(--u-text-xs); padding-bottom: 28px; }
+footer > .copyright { width: 100%; font-size: var(--u-text-xs); padding-bottom: 4px; }
+footer > .company { width: 100%; font-size: var(--u-text-xs); font-style: normal; color: var(--u-text-muted); padding-bottom: 28px; }
 /* Cross-product links (UI-STANDARD "Cross-product links"): the six UnifyAI
    products in every footer, and as cards in the homepage's last section. */
 .footer-products { width: 100%; margin-top: 8px; padding-top: 20px; border-top: var(--u-rule); }

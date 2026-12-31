@@ -398,6 +398,15 @@ textarea {
   text-align: center;
 }
 
+/* Bottom left of the page, bottom right in Arabic (UI-STANDARD). */
+.company {
+  align-self: stretch;
+  margin-top: auto;
+  font-size: var(--u-text-xs);
+  font-style: normal;
+  color: var(--u-text-muted);
+}
+
 .below a {
   color: var(--u-text-muted);
   font-weight: 400;

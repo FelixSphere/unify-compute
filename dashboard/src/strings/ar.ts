@@ -142,6 +142,7 @@ const c: Record<string, string> = {
   'common.loading-your-balance': 'جارٍ تحميل رصيدك…',
   'common.log-in': 'تسجيل الدخول',
   'common.log-out': 'تسجيل الخروج',
+  'common.malaysia': 'ماليزيا',
   'common.menu': 'القائمة',
   'common.name': 'الاسم',
   'common.nav-foot': 'مهام GPU، تُفوتر بالثانية',

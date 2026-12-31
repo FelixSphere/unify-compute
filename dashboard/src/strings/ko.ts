@@ -142,6 +142,7 @@ const c: Record<string, string> = {
   'common.loading-your-balance': '잔액을 불러오는 중…',
   'common.log-in': '로그인',
   'common.log-out': '로그아웃',
+  'common.malaysia': '말레이시아',
   'common.menu': '메뉴',
   'common.name': '이름',
   'common.nav-foot': '초 단위로 과금되는 GPU 작업',

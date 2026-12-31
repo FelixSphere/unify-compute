@@ -3,6 +3,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { defineConfig, type Plugin } from 'vite';
 import { COMPUTE_API, CONTACT_EMAIL, TERMS_URL } from '../app/links';
+import { COMPANY_ADDRESS, COMPANY_NAME } from '../lib/company';
 
 // The app host's pages (app.compute.unifyai.us), built apart from the
 // marketing site's vinext export. vinext streams each page's RSC payload as
@@ -167,7 +168,8 @@ const partials: Record<string, (arg: string) => string> = {
       </dialog>`,
   legal: () =>
     `<p data-i18n="signup.legal" class="legal">By signing up you agree to the <a href="${TERMS_URL}">Terms and Conditions</a> and <a href="${PRIVACY_URL}">Privacy Policy</a>.</p>`,
-  below: () => `<p class="below">© ${new Date().getFullYear()} UnifyAI · <a data-i18n="common.privacy" href="${PRIVACY_URL}">Privacy</a> · <a data-i18n="common.terms" href="${TERMS_URL}">Terms</a></p>`,
+  below: () => `<p class="below">© ${new Date().getFullYear()} UnifyAI · <a data-i18n="common.privacy" href="${PRIVACY_URL}">Privacy</a> · <a data-i18n="common.terms" href="${TERMS_URL}">Terms</a></p>
+      <address class="company"><bdi dir="ltr">${COMPANY_NAME} · <span data-i18n="common.malaysia">Malaysia</span></bdi><br /><bdi dir="ltr">${COMPANY_ADDRESS}</bdi></address>`,
   // The signed-out pages' 64px top bar, as Unify Data's /app has: the brand,
   // the language picker, and Log in / Sign up at the right (UI-STANDARD
   // "Marketing header"), minus the link to the page you are on.
