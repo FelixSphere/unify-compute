@@ -371,7 +371,9 @@ func testDashboardJobLifecycle(t *testing.T) {
 	if plain.Month != a.clock.Now().UTC().Format("2006-01") {
 		t.Fatalf("usage without month answered %s", plain.Month)
 	}
-	prev := time.Now().UTC().AddDate(0, -1, 0).Format("2006-01")
+	// From day one: a month back from the 31st can land in this month again.
+	now := time.Now().UTC()
+	prev := now.AddDate(0, 0, -now.Day()).Format("2006-01")
 	a.dashGet("/usage?month="+prev, s, &u)
 	if u.TotalUSD != "0.0000" || u.GPUSeconds != 0 || len(u.BySKU) != 0 {
 		t.Fatalf("previous month %+v", u)
