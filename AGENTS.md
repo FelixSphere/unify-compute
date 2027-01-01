@@ -261,6 +261,18 @@ went straight to production unverified.
 For unify-compute both stacks exist, and `release.yml` refuses a
 production release of digests that have not run on staging first.
 
+**Staging is switched off between releases** (operator decision 2027-01-01, to
+save about USD 1.6 a day). Its load balancer and DNS names are removed and the
+host `i-06125c23285803d7a` is stopped; disks, data, certificates, secrets and
+IAM stay. So `staging.compute.unifyai.us` not resolving is the normal state,
+not an outage. Before a staging release, on the Mac mini:
+
+    ~/.unifyai-cicd/ops/staging-pause/staging.sh resume compute
+
+and after the release is recorded, `pause compute`. `status compute` says which
+it is. While it is paused, a `terraform plan` of `deploy/aws/envs/staging` wants
+to create the load balancer parts and DNS names again: that is the pause, not drift.
+
 When you hand a change over, say:
 
 - the merged commit or tag, and the delta in a sentence per commit;
