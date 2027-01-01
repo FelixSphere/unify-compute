@@ -16,6 +16,9 @@ WORKDIR /src
 COPY package.json package-lock.json ./
 RUN npm ci --no-audit --no-fund
 COPY . .
+# The footers print the year of the build. CI passes it so that a new year
+# misses the layer cache; the build itself reads the clock, not this.
+ARG BUILD_YEAR=
 # The *.txt files are the client-side navigation payloads; without them every
 # link click degrades to a full page load.
 RUN npm run build \
